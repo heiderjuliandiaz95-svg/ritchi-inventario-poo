@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema Ritchi - Inventario Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="css/estilos.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo">Ritchi<span>.</span></div>
+  <div class="header-right">
+    <span id="admin-badge" style="display:none" class="badge-admin">ADMIN</span>
+    <button class="btn-admin" onclick="app.botonAdmin()" id="admin-btn">Admin</button>
+  </div>
+</header>
+
+<div id="nav-wrap" class="nav-wrap" style="display:none">
+  <button class="tab-btn" data-tab="inventory" onclick="app.cambiarPestana('inventory')">Inventario</button>
+  <button class="tab-btn" data-tab="catalog" onclick="app.cambiarPestana('catalog')">Catálogo</button>
+</div>
+
+<!-- Aqui la clase App pinta el catalogo o el inventario -->
+<div class="main-wrap"><div id="main"></div></div>
+
+<!-- Firebase (version compat): base de datos en tiempo real -->
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+
+<!-- Mis clases. El orden importa: primero las clases padre -->
+<script src="js/modelo/Producto.js"></script>
+<script src="js/modelo/Remision.js"></script>
+<script src="js/datos/demo.js"></script>
+<script src="js/datos/BaseDatos.js"></script>
+<script src="js/servicios/Inventario.js"></script>
+<script src="js/servicios/Sesion.js"></script>
+<script src="js/servicios/Escaner.js"></script>
+<script src="js/servicios/ProcesadorImagenes.js"></script>
+<script src="js/servicios/ExportadorExcel.js"></script>
+<script src="js/impresion/logo.js"></script>
+<script src="js/impresion/Impresion.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

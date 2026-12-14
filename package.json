@@ -1,0 +1,12 @@
+{
+  "name": "ritchi-inventario-poo",
+  "version": "2.0.0",
+  "description": "Ritchi Inventario Pro y Catálogo pasado a programación orientada a objetos",
+  "scripts": {
+    "test": "node test/pruebas.js"
+  },
+  "author": "Heider Julián Díaz Segura",
+  "devDependencies": {
+    "xlsx": "0.18.5"
+  }
+}
